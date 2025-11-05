@@ -46,7 +46,7 @@ const Navbar: React.FC = () => {
             <img
               src={logo}
               alt="FirstClass Schools logo"
-              className="h-8 sm:h-10 md:h-12 w-auto object-contain -ml-2"
+              className="h-14 sm:h-12 md:h-16 w-auto object-contain -ml-2"
             />
             <span className="sr-only">FirstClass Schools</span>
           </Link>
@@ -62,15 +62,15 @@ const Navbar: React.FC = () => {
               Search
             </label>
             <div className="relative w-full">
-              {/* <input
+              <input
                 id="desktop-search"
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 placeholder="Search news, staff, admissions..."
                 className="w-full border border-royalBlue/10 rounded-full px-4 py-2 pl-10 text-sm focus:outline-none focus:ring-2 focus:ring-royalGold/30 transition"
                 aria-label="Search"
-              /> */}
-              {/* <svg
+              />
+              <svg
                 className="w-5 h-5 absolute left-3 top-1/2 -translate-y-1/2 text-royalBlue/60 pointer-events-none"
                 viewBox="0 0 24 24"
                 fill="none"
@@ -92,7 +92,7 @@ const Navbar: React.FC = () => {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
-              </svg> */}
+              </svg>
 
               <button
                 type="submit"
